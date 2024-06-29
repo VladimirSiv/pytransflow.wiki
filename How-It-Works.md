@@ -35,7 +35,7 @@ pytransflow has the following main components
 
 The following diagram depicts a simple overview of pytransflow structure
 
-![pytransflow-simple-overview](pytransflow-simple-overview.png)
+![pytransflow-simple-overview](pytransflow-simple-overview.jpg)
 
 The flow configuration is defined in a YAML file, and it has the following
 structure
@@ -56,7 +56,7 @@ transformations:
 
 Loading of these YAML files can be illustrated in the following fashion
 
-![flow-configuration](flow-configuration.png)
+![flow-configuration](flow-configuration.jpg)
 
 Looking at the diagram, we can see multiple concepts related to flow
 configuration
@@ -131,7 +131,7 @@ transformations:
 
 This configuration looks like this
 
-![input-output-datasets](input-output-datasets.png)
+![input-output-datasets](input-output-datasets.jpg)
 
 All processed records are routed to output datasets `c` and `d`. However, we
 can control which record goes where using a conditional routing. There are two
@@ -507,7 +507,7 @@ transformations:
 
 `schema_name` is defined using `<filename>.<class-name>`.
 
-![schema-validation](schema-validation.png)
+![schema-validation](schema-validation.jpg)
 
 ## Parallelization
 
@@ -535,4 +535,4 @@ Each core will run its own `FlowPipeline` and process records from a single
 batch, after gathering processed and failed records, we join results
 from multiple pipelines and produce a single result `Dataset`.
 
-![parallelization](parallelization.png)
+![parallelization](parallelization.jpg)

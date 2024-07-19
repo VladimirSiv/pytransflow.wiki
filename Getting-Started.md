@@ -1,3 +1,11 @@
+## Installation
+
+`pytransflow` is available on PyPI at [pytransflow](https://pypi.org/project/pytransflow/).
+
+```
+pip install pytransflow
+```
+
 ## Simple Flow
 
 After installing pytransflow, create the `flows` directory in the root of

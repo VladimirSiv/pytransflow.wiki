@@ -19,6 +19,7 @@ Some of the features pytransflow provides include:
 The following sections provide more details on how to use this library:
 
 - [Getting Started](Getting-Started)
+  - [Installation](Getting-Started#installation)
   - [Simple Flow](Getting-Started#simple-flow)
   - [Path Separator](Getting-Started#path-separator)
   - [Conditions](Getting-Started#conditions)
